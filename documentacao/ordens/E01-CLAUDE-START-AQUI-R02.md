@@ -2,6 +2,20 @@
 
 **Corte verificado:** 01/12/2026. **Cliente:** TERPORT. **Responsable del proyecto:** PROCEIT. **Estado:** incorporación y desarrollo E01 acotado cuando el responsable remita esta orden; NO es autorización de acceso o modificación del servidor, DB1, despliegue o merge. **Lee este documento completo antes de actuar.**
 
+## DECISIÓN DEL RESPONSABLE — E01: MISMAS TABLAS Y CAMPOS DEL PHP R10 (01/12/2026)
+
+**Respuesta obligatoria a la decisión "¿Contra cuál banco la E01 debe grabar la Agenda?": Opción A — Legado, vía COPIA FIEL de homologación.**
+
+1. **La E01 reutilizará EXACTAMENTE las tablas y columnas existentes que la Agenda Comercial PHP R10 utiliza**, preservando nombres, tipos reales, relaciones, comportamiento de lectura/escritura y las reglas de negocio. **No crear tablas, campos, columnas nuevas, renombrar, reestructurar, alterar tipos, añadir constraints ni ejecutar migraciones para la E01 sin autorización explícita del responsable**.
+2. Para homologación, usar sólo una **copia fiel y autorizada del esquema/datos de prueba del DB1 legado**, no una BD de diseño nuevo. Reproducir los mismos objetos de la versión operativa del PHP y validar la integridad de la copia antes de probar escrituras. **Claude no está autorizado a copiar, leer o escribir DB1 por su cuenta**.
+3. **En producción**, sólo tras homologación y aprobación expresa del responsable, la aplicación Node deberá trabajar con las **mismas tablas existentes en el DB1** que la PHP R10 utilizaba; no escribir directamente en DB1 durante el desarrollo.
+4. Si una columna/tabla indicada en el código PHP no existe en la BD de homologación, o su tipo/clave no está confirmado, marcar **PENDIENTE — divergencia PHP R10 × DB1**, indicar archivo/línea/SQL afectado y **parar la función dependiente**. No suponer, crear, sustituir por equivalente ni inventar una solución.
+5. Para login, utilizar el mecanismo de identidad autorizado por TERPORT. **No inventar tabla de usuarios/campos de autenticación en DB1** ni basarse en `mockUsers` como login real. Si la autenticación real requiere un almacén adicional, proponerlo en la revisión técnica y **pedir decisión** antes de implementarlo.
+6. Esta decisión **NO cambia el plan F02** de un SQL Server nuevo para el sistema completo. E01 es una entrega incremental sobre el **esquema legado intacto**. La pregunta de Claude no autoriza aplicar ahora el diseño V2 (opción C) ni conectarse directamente a producción sin homologación (opción B).
+7. Conservar el layout React/Next.js existente. Cambiar backend de PHP a Node.js **no implica modificar la base ni perder funciones**. Para cada una de las 24 acciones, entregar matriz `acción R10 → SQL exacto → tabla.columna existente → servicio Node → evidencia en homologación`.
+
+**Esta es una decisión de alcance del responsable, no una simple preferencia del asistente. No reabrirla como pregunta genérica A/B/C.**
+
 ## 0. Qué es este proyecto y qué problema resolvemos
 
 TERPORT es una operación portuaria con sistema de gestión tarifaria y comercial histórico **PHP + SQL Server**, y un **prototipo React/Next.js** de interfaz aprobado visualmente. PROCEIT está realizando la ingeniería reversa del legado antes de construir un **sistema nuevo** en React/Node.js/SQL Server. El plan total contempla **50 requisitos de negocio RF-01…RF-50**, que existen como tareas separadas en Linear.
