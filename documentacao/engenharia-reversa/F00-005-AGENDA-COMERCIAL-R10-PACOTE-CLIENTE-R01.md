@@ -1,8 +1,27 @@
 # TERPORT · F00-005 — Agenda Comercial V2 R10 · Pacote de referência informado como último enviado ao cliente (R01)
 
 **Data de registro:** 2026-12-01. **Origem:** arquivo anexado nesta conversa pelo responsável PROCEIT: `TERPORT_AGENDA_COMERCIAL_V2_R10_MENU_CORRIGIDO_PHP52(1).zip`.  
-**Situação da versão:** **R10 declarada pelo responsável como a última versão enviada ao cliente.** Esta classificação se baseia na indicação expressa do responsável e na integridade do pacote recebido; **não foi verificada independentemente a data, o canal de envio, o recebimento pelo cliente nem se R10 está instalada/ativa no servidor**.
+**Situação da versão (atualizada 01/12/2026):** **R10 identificada pelo responsável como última versão enviada ao cliente e que funcionou para eles.** Captura de remessa via WhatsApp apresentada; não há validação independente dos arquivos instalados, das 24 operações em execução ou do ambiente de produção. Ver seção 0.
 **Tratamento de segurança:** este repositório permanece público; **não adicionar o ZIP, PHP real, scripts de ativação, arquivos de configuração, credenciais, dados do cliente ou históricos operacionais**. Publicar somente inventário e análise de diferenças.
+
+## 0. Complemento de evidência — envio e funcionamento relatado (01/12/2026)
+
+**Nova evidência apresentada pelo responsável:** captura de conversa do WhatsApp enviada nesta conversa. A imagem apresenta o envio de um **ZIP da Agenda Comercial V2 R10 Menu Corrigido**, indicado como **49 KB**, e mensagens subsequentes:
+
+- `tools\\ACTIVAR_MENU_V2.cmd solamente este archivo fue ajustado`
+- `C:\\xampp\\htdocs\\terportv2\\`
+
+**Declaração explícita do responsável:** “esta é a versão que mandei para o cliente que para eles funcionou”.
+
+**Conclusão atualizada, sem extrapolação:**
+1. A R10 passa de “última versão enviada segundo o responsável” para **“último pacote cuja remessa ao cliente é sustentada pela captura apresentada, e que o responsável informa ter funcionado para eles”**. A imagem mostra uma remessa pelo WhatsApp e o nome de arquivo truncado; a correspondência com o ZIP completo anexado foi **identificada pelo responsável**, não provada por hash do anexo do WhatsApp.
+2. A mensagem indica que **somente `tools/ACTIVAR_MENU_V2.cmd` teria sido ajustado em relação a uma versão de referência não especificada na conversa**. Isso **não invalida** a comparação binária R10 × ZIP geral: nela há **14 arquivos diferentes** e 5 iguais. Não sabemos qual era exatamente a versão imediatamente anterior à remessa WhatsApp.
+3. O caminho `C:\\xampp\\htdocs\\terportv2\\` aparece na conversa como **diretório informado para a atualização**; não constitui comprovação de que os 19 arquivos tenham sido implantados ali ou de que esse seja o diretório atualmente ativo.
+4. **Funcionamento:** há **relato positivo do responsável sobre o resultado obtido pelo cliente**; não houve teste independente por ChatGPT, coleta de log, comparação de hash no servidor, comprovação de qual PHP/SQLSRV foi utilizado nem homologação abrangente de todas as 24 ações.
+5. O arquivo R10 nesta conversa tem **50.146 bytes (49 KB arredondados)**, coerente com o tamanho exibido na captura; sua identidade local é assegurada pelo SHA-256 registrado abaixo. Tamanho e nome truncado não equivalem a comparação criptográfica do anexo de WhatsApp.
+6. **Sem Gmail:** o registro usa apenas a captura fornecida e a declaração do responsável. A imagem não será subida ao repositório público por precaução com informações de conversa.
+
+**Baseline da Entrega E01:** **R10 validada em uso pelo cliente segundo o responsável**, diferentemente de mera versão candidata; mesmo assim, para integrar no React é obrigatório identificar quais arquivos estão efetivamente instalados e conciliar o `index.php` do host, porque o ZIP geral contém versão diferente do roteador.
 
 ## 1. Identidade e integridade da fonte
 
@@ -75,9 +94,9 @@
 | É um pacote nomeado R10/Menu Corrigido/PHP52 | **COMPROVADO pelo nome e conteúdo do arquivo** |
 | O ZIP enviado agora está íntegro e tem 19 arquivos | **COMPROVADO pela leitura e SHA-256** |
 | Difere de 14 componentes da cópia integral previamente analisada | **COMPROVADO por comparação binária** |
-| É a **última versão enviada ao cliente** | **INFORMADO PELO RESPONSÁVEL**, aceito como baseline operacional documental desta fase |
-| O cliente recebeu/instalou exatamente esse ZIP | **NÃO VERIFICADO INDEPENDENTEMENTE** |
-| O PHP da Agenda R10 está operacional no servidor hoje | **NÃO VERIFICADO EM EXECUÇÃO** |
+| É a **última versão enviada ao cliente** | **DECLARADO PELO RESPONSÁVEL E SUSTENTADO POR CAPTURA DE ENVIO VIA WHATSAPP**; identidade completa do anexo comprovada localmente, não por hash da conversa |
+| O cliente recebeu/instalou exatamente esse ZIP | **ENVIO APRESENTADO EM CAPTURA E FUNCIONAMENTO RELATADO; arquivos efetivamente instalados NÃO VERIFICADOS INDEPENDENTEMENTE** |
+| O PHP da Agenda R10 está operacional no servidor hoje | **FUNCIONAMENTO PARA O CLIENTE RELATADO PELO RESPONSÁVEL**; status *atual* do servidor NÃO VERIFICADO DIRETAMENTE |
 | O R10 pode ser exposto via React sem adaptações | **NÃO VERIFICADO** |
 | O servidor cliente usa PHP 5.2.9 e SQLSRV compatível | **NÃO VERIFICADO** |
 
