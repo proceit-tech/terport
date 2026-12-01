@@ -1,5 +1,7 @@
 # TERPORT · E01-R01 — ORDEN COMPLETA PARA CLAUDE — Login real + Agenda Comercial R10 en React/Node
 
+> **01/12/2026 — ESTE TEXTO R01 FOI CONSOLIDADO EM [E01-R02 — START AQUI PARA CLAUDE](E01-CLAUDE-START-AQUI-R02.md).** Para um Claude sem contexto anterior, começar pela R02, que inclui a ordem R01 na íntegra, o estado verificado dos dois repositórios, 50 RF no Linear, conflitos de instruções antigas e bloqueios de infraestrutura. R01 preservada para histórico.
+
 **Fecha:** 01/12/2026. **Responsable:** PROCEIT. **Estatus:** orden preparada para ejecución por Claude tras el envío por el responsable. No equivale a merge, despliegue ni acceso a base productiva.
 **Linear:** PRO-375 (Entrega 01); PRO-366 (Agenda PHP); PRO-364 (prototipo/servidor); PRO-356 (auditoría histórica, que sigue independiente).
 
