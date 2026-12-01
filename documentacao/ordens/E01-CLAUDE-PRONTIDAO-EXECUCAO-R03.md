@@ -1,5 +1,19 @@
 # TERPORT — E01-R03 · Orden de entrada a desarrollo para Claude
 
+## ACTUALIZACIÓN DE AUDITORÍA — P0 CERRADO 01/12/2026
+
+**PRO-377 / P0 fue revisada y aceptada SOLO como matriz documental (Done en Linear). NO REHACER P0.** Revisión y decisiones en el [comentario del PR privado](https://github.com/proceit-tech/terportV2/pull/2#issuecomment-7321128233). HEAD de código sigue `a3fc8885d489336945dd9af8a98ed958dfd9b99c`; no se cambió código en P0.
+
+- L10 `agenda.cotizaciones` existe en la API PHP R10 y debe migrarse al servicio Node; JS R10 no la consume: **sin pantalla nueva por defecto**.
+- Los destinatarios SMTP al cierre **no tienen filtro ACTIVO** en PHP; paridad registrada, cambio sujeto a decisión humana.
+- **Matriz histórica de roles hallada** en `terport/configs/modules.edu.php` del ZIP completo: `agenda_comercial_v2` y `agenda_comercial_detalle_v2` autorizan `ADMINISTRADOR` y `COMERCIAL`. Referencia de extracción **sin archivo crudo** en el [README privado de login](https://github.com/proceit-tech/terportV2/blob/reference/e01-login-sanitizado-20261201/reference/login-legado-sanitizado/README.md). Aún falta confirmar versión instalada y proveedor de contraseña.
+- Seis parsers sin prueba directa: `parseAgendaId`, `parseBuscarArticulos`, `parseObtenerContacto`, `parseContactoId`, `parseCatalogoCotizaciones`, `parseAprobarCotizacion`; cubrir en sus respectivos lotes B/C.
+- Biblioteca Node para XLSX: **pendiente propuesta y evaluación**; PHPExcel no se copia a Node. OBS-01 triggers sigue abierto para homologación.
+- **Lotes B / PRO-378, C1 / PRO-379, C2-C3 / PRO-380, C5 / PRO-376 permanecen Todo y NO AUTORIZADOS por cierre automático de P0**. La siguiente orden debe indicar explícitamente el lote permitido. Ningún SQL/DDL, merge, deploy, acceso al DB1 o corte PHP permitido.
+
+El texto original de esta orden se conserva debajo como antecedente de P0 y planeamiento de lotes, **pero su acción P0 ya está concluida**.
+
+
 **PROCEIT — 01/12/2026.** La E01 **puede desarrollarse en ambiente aislado** sobre el prototipo aprobado, con PHP R10 como referencia y SQL Server legado SIN cambios de esquema. **No** hay autorización de SQL real/DDL, merge, deploy, alteraciones al servidor ni corte PHP.
 
 ## Fuentes obligatorias (leer antes de trabajar)
