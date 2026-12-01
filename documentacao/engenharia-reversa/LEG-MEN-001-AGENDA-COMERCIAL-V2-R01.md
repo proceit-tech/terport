@@ -1,5 +1,8 @@
 # LEG-MEN-001 · Agenda Comercial V2 — ficha técnica F00/R01
 
+> **ATUALIZAÇÃO DE FONTE — 01/12/2026:** o responsável entregou o ZIP `TERPORT_AGENDA_COMERCIAL_V2_R10_MENU_CORRIGIDO_PHP52(1).zip` (SHA-256 `d2c33ff63e600fde8072a4701df68ab186fa1f5e701ed6563b35ab60637481ad`), identificado como **última versão enviada ao cliente**. A presente ficha R01 foi baseada no ZIP geral anterior (SHA `3e89b3e3...`), portanto **não descreve integralmente a R10**. Dos 19 arquivos do pacote R10, 14 diferem do ZIP geral. Para integração Login + Agenda, utilizar **R10 como baseline documental de entrega**, após conciliar as diferenças e a instalação real. Registro de integridade e limites: [F00-005](F00-005-AGENDA-COMERCIAL-R10-PACOTE-CLIENTE-R01.md). Não há comprovação independente de instalação/execução da R10.
+
+
 **Data:** 2026-11-23 · **Estado:** DOCUMENTADO por leitura estática; **NÃO HOMOLOGADO** pelo responsável.
 **Fonte:** terport.zip, SHA256 3e89b3e3d92549ff38990cc8296075ad3eb7788553fb5641246fc2eb6fd506a6.
 **Regra:** documentação do PHP legado REAL; não confundir com o protótipo React. Nenhum PHP/SQL executado; nenhum arquivo de produção alterado; nenhum segredo publicado.
