@@ -2,6 +2,16 @@
 
 **Corte verificado:** 01/12/2026. **Cliente:** TERPORT. **Responsable del proyecto:** PROCEIT. **Estado:** incorporación y desarrollo E01 acotado cuando el responsable remita esta orden; NO es autorización de acceso o modificación del servidor, DB1, despliegue o merge. **Lee este documento completo antes de actuar.**
 
+## DECISIÓN ACTUALIZADA DEL RESPONSABLE — 01/12/2026 — SUSTITUCIÓN COMPLETA DE PHP POR NODE
+
+**La PHP será retirada y sólo Node.js + React debe funcionar en la solución final.** Toda funcionalidad PHP legada debe ser inventariada, preservada como conocimiento y sustituida en Node.js conforme se migran los módulos. E01 debe entregar **Login + Agenda Comercial R10 operativos SIN PHP**, incluidas **todas las dependencias automáticas del `index.php` que afecten a esa Agenda**. La pregunta D-04 sobre vencimientos queda **DECIDIDA: OPCIÓN B, migrar a Node**. La recomendación anterior de dejar ese job exclusivamente en PHP está **REVOCADA** para la entrega final.
+
+**Referencia vinculante de detalle:** [E01-D04 — Migración total PHP a Node](E01-D04-DECISAO-MIGRACAO-TOTAL-PHP-PARA-NODE-R01.md). El job `index.php:191–249` debe convertirse en proceso autónomo de Node, sin depender de visitas al sistema, con protección de ejecución única y transacciones para evitar duplicaciones, usando las **tablas y columnas existentes**. El job PHP **no puede continuar** al desactivar PHP. No encender ambos en paralelo contra la misma BD. No inventar frecuencia, esquema ni credenciales.
+
+**Importante para el cronograma:** no afirmar que *todo TERPORT* puede apagar su PHP mientras existan módulos legados necesarios todavía sin sustituir; cada módulo se corta sólo después de la cobertura/validación Node. La E01 puede eliminar dependencia PHP de **Login y Agenda** una vez homologados todos sus flujos, job y reportes, no implica que los demás 50 requisitos estén desarrollados.
+
+**Restricciones intactas:** PR Draft; sin merge, SQL productivo, DDL, deploy ni corte sin autorización expresa del responsable. Claude debe entregar primero diseño/matriz del D-04 dentro de C01 y solicitar auditoría.
+
 ## DECISIÓN DEL RESPONSABLE — E01: MISMAS TABLAS Y CAMPOS DEL PHP R10 (01/12/2026)
 
 **Respuesta obligatoria a la decisión "¿Contra cuál banco la E01 debe grabar la Agenda?": Opción A — Legado, vía COPIA FIEL de homologación.**
